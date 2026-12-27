@@ -36,7 +36,7 @@ jobs:
     if: needs.trava.outputs.seguir == 'sim'
     runs-on: ubuntu-latest
     timeout-minutes: 110
-    env: {EP: "${{ needs.trava.outputs.episodio }}", PUB: "${{ needs.trava.outputs.publicar }}", DVH_TOOLS: "${{ github.workspace }}/.ferramentas", DVH_PROC: "3"}
+    env: {EP: "${{ needs.trava.outputs.episodio }}", PUB: "${{ needs.trava.outputs.publicar }}", DVH_TOOLS: "${{ github.workspace }}/ferramentas", DVH_PROC: "3"}
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ github.ref_name }}"}
