@@ -1,0 +1,296 @@
+{
+ "id": "007-funcionario-exemplar",
+ "origem": "equipe",
+ "titulo": "O estoque sumia toda sexta. O culpado levava o café.",
+ "lei": "furto_qualificado",
+ "placa": "",
+ "presos": [
+  "paulo"
+ ],
+ "elenco": {
+  "marta": {
+   "pele": "media",
+   "cabelo": "ruivo",
+   "penteado": "bun",
+   "roupa": "#4a6ad0",
+   "calca": "#30343e",
+   "extras": [
+    "oculos"
+   ],
+   "voz": "pf_dora"
+  },
+  "paulo": {
+   "pele": "media",
+   "cabelo": "branco",
+   "penteado": "calvo",
+   "roupa": "#6a8a5a",
+   "calca": "#40464e",
+   "extras": [
+    "cracha",
+    "oculos"
+   ],
+   "voz": "pm_santa"
+  },
+  "davi": {
+   "pele": "clara",
+   "cabelo": "castanho",
+   "penteado": "short",
+   "roupa": "#e0a030",
+   "calca": "#35405a",
+   "extras": [
+    "cracha"
+   ],
+   "voz": "pm_santa"
+  }
+ },
+ "cenas": [
+  {
+   "t": "Toda sexta-feira, sumia mercadoria do estoque. E ninguém via nada.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "caixa",
+    "fundo": "roxo"
+   },
+   "titulo": "TODA SEXTA",
+   "clima": "misterio"
+  },
+  {
+   "t": "O culpado era quem levava o café pra todo mundo.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "paulo",
+    "cenario": "loja",
+    "cara": "sorriso",
+    "pose": "parado",
+    "camera": "medio"
+   },
+   "titulo": "O MAIS QUERIDO",
+   "cor": "amarelo"
+  },
+  {
+   "t": "Marta é dona de um mercadinho. Em 2 meses, sumiram R$ 9.000 em produtos.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "marta",
+    "cenario": "loja",
+    "cara": "serio",
+    "pose": "segura",
+    "objeto": "documento"
+   },
+   "faixa": "MARTA, COMERCIANTE",
+   "titulo": "- R$ 9.000",
+   "cor": "vermelho",
+   "clima": "memoria",
+   "pausa": 0.35
+  },
+  {
+   "t": "Todo mundo desconfiou do Davi. O funcionário novo.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "davi",
+    "cenario": "loja",
+    "cara": "triste",
+    "pose": "mesa"
+   },
+   "titulo": "O NOVATO?",
+   "clima": "golpe"
+  },
+  {
+   "t": "Dona Marta, eu nunca peguei nada.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "davi",
+    "cenario": "loja",
+    "cara": "triste",
+    "pose": "fala"
+   },
+   "voz": "davi",
+   "pausa": 0.25
+  },
+  {
+   "t": "Seu Paulo, 15 anos de casa, até defendeu o rapaz.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "paulo",
+    "com": "davi",
+    "cenario": "loja",
+    "acao": "conversa",
+    "cara": "sorriso",
+    "cara2": "triste"
+   }
+  },
+  {
+   "t": "Marta não acusou ninguém. Foi à delegacia, e registrou a ocorrência.",
+   "plano": {
+    "tipo": "fachada"
+   },
+   "clima": "investigacao",
+   "pausa": 0.3
+  },
+  {
+   "t": "A inspetora Helena pediu 3 coisas: as notas, as escalas, e as câmeras.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "helena",
+    "cenario": "delegacia",
+    "cara": "serio",
+    "pose": "fala"
+   },
+   "faixa": "INSPETORA HELENA"
+  },
+  {
+   "t": "As câmeras não mostravam nada. E esse era o problema.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "camera",
+    "fundo": "azul"
+   },
+   "titulo": "NADA?",
+   "cor": "amarelo"
+  },
+  {
+   "t": "Toda sexta, às 18h10, a imagem travava. Por exatos 4 minutos.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "helena",
+    "cenario": "delegacia",
+    "cara": "serio>choque",
+    "pose": "pensa",
+    "vira": 0.55
+   },
+   "titulo": "4 MINUTOS",
+   "cor": "vermelho",
+   "clima": "golpe"
+  },
+  {
+   "t": "Só uma pessoa tinha a senha do sistema. E a chave dos fundos.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "chave",
+    "fundo": "laranja"
+   },
+   "titulo": "A CHAVE",
+   "cor": "branco"
+  },
+  {
+   "t": "Seu Paulo.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "paulo",
+    "cenario": "loja",
+    "cara": "sorriso>malicia",
+    "pose": "parado",
+    "vira": 0.35,
+    "luz": "golpe",
+    "treme": 1
+   },
+   "clima": "silencio",
+   "pausa": 0.4,
+   "som": "impacto"
+  },
+  {
+   "t": "Ele saía com o saco de lixo. Só que não era lixo.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "paulo",
+    "cenario": "frente",
+    "cara": "malicia",
+    "pose": "segura",
+    "objeto": "sacola",
+    "camera": "medio"
+   },
+   "titulo": "NÃO ERA LIXO",
+   "cor": "vermelho",
+   "clima": "acao"
+  },
+  {
+   "t": "Na sexta seguinte, quem esperava nos fundos era a polícia.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "helena",
+    "com": "paulo",
+    "cenario": "frente",
+    "acao": "prende"
+   },
+   "pausa": 0.25
+  },
+  {
+   "t": "E Marta pediu desculpas ao Davi. Na frente de todo mundo.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "marta",
+    "com": "davi",
+    "cenario": "loja",
+    "acao": "conversa",
+    "cara": "sorriso",
+    "cara2": "feliz"
+   },
+   "titulo": "DESCULPA, DAVI",
+   "cor": "verde",
+   "clima": "memoria",
+   "pausa": 0.3
+  }
+ ],
+ "dicas": [
+  {
+   "t": "Suspeita não é prova. Não acuse. Registre, e deixe a polícia investigar.",
+   "titulo": "SUSPEITA NÃO\\NÉ PROVA"
+  },
+  {
+   "t": "Troque as senhas, controle as chaves, e confira o estoque toda semana.",
+   "passos": [
+    "TROQUE AS SENHAS",
+    "CONTROLE AS CHAVES",
+    "CONFIRA O ESTOQUE"
+   ]
+  }
+ ],
+ "pergunta": {
+  "t": "Você também desconfiou do Davi? Seja sincero, aqui nos comentários.",
+  "titulo": "VOCÊ CULPOU\\NO DAVI?",
+  "plano": {
+   "tipo": "pessoa",
+   "quem": "davi",
+   "cenario": "loja",
+   "cara": "serio",
+   "pose": "bracos"
+  }
+ },
+ "capa": {
+  "selo": "SUMIA TODA SEXTA",
+  "linhas": [
+   "NINGUÉM",
+   "DESCONFIOU"
+  ],
+  "cor": "amarelo",
+  "cena": {
+   "quem": "paulo",
+   "cenario": "loja",
+   "cara": "malicia",
+   "pose": "mostra",
+   "objeto": "caixa"
+  }
+ },
+ "legenda": {
+  "gancho": "Toda sexta sumia mercadoria. Todo mundo culpou o funcionário novo.",
+  "texto": "A imagem da câmera travava sempre na mesma hora, por exatos 4 minutos. E só uma pessoa tinha a senha.",
+  "dicas": [
+   "Suspeita não é prova: não acuse, registre a ocorrência",
+   "Troque as senhas do sistema de câmeras com frequência",
+   "Controle quem tem as chaves",
+   "Confira o estoque toda semana"
+  ],
+  "pergunta": "Você também desconfiou do Davi? Seja sincero nos comentários."
+ },
+ "hashtags": [
+  "misterio",
+  "furto",
+  "investigacao",
+  "comercio",
+  "cameradeseguranca",
+  "historias",
+  "justica",
+  "delegacia24h",
+  "animacao3d"
+ ]
+}

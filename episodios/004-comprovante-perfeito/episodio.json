@@ -1,0 +1,281 @@
+{
+ "id": "004-comprovante-perfeito",
+ "origem": "equipe",
+ "titulo": "O comprovante era perfeito. Só faltava o dinheiro.",
+ "lei": "estelionato",
+ "placa": "",
+ "presos": [
+  "rui"
+ ],
+ "elenco": {
+  "jorge": {
+   "pele": "negra",
+   "cabelo": "grisalho",
+   "penteado": "short",
+   "roupa": "#2f78c8",
+   "calca": "#30343e",
+   "extras": [
+    "avental",
+    "bigode"
+   ],
+   "voz": "pm_santa"
+  },
+  "rui": {
+   "pele": "clara",
+   "cabelo": "castanho",
+   "penteado": "social",
+   "roupa": "#f2f4f8",
+   "calca": "#26304a",
+   "extras": [
+    "paleto",
+    "escuros"
+   ],
+   "voz": "pm_santa"
+  }
+ },
+ "cenas": [
+  {
+   "t": "O cliente mostrou o comprovante do Pix. Nome certo, valor certo, hora certa.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "rui",
+    "cenario": "loja",
+    "cara": "sorriso",
+    "pose": "mostra",
+    "objeto": "celular"
+   },
+   "titulo": "PIX FEITO?",
+   "clima": "misterio"
+  },
+  {
+   "t": "Só faltava uma coisa: o dinheiro.",
+   "plano": {
+    "tipo": "saldo",
+    "de": 0,
+    "para": 0,
+    "linhas": [
+     [
+      "Pix recebido",
+      "R$ 0"
+     ]
+    ],
+    "rotulo": "Conta da loja"
+   },
+   "titulo": "R$ 0",
+   "cor": "vermelho",
+   "clima": "golpe"
+  },
+  {
+   "t": "Seu Jorge tem uma loja de ferramentas há 20 anos.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "jorge",
+    "cenario": "loja",
+    "cara": "sorriso",
+    "pose": "mesa",
+    "camera": "medio"
+   },
+   "faixa": "SEU JORGE, COMERCIANTE",
+   "clima": "memoria",
+   "pausa": 0.35
+  },
+  {
+   "t": "No sábado, com a loja cheia, entrou um homem de terno.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "rui",
+    "cenario": "loja",
+    "cara": "sorriso",
+    "pose": "fala",
+    "camera": "medio"
+   }
+  },
+  {
+   "t": "Quero 3 furadeiras. Pago no Pix, agora mesmo!",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "rui",
+    "cenario": "loja",
+    "cara": "sorriso",
+    "pose": "comemora"
+   },
+   "voz": "rui",
+   "pausa": 0.2
+  },
+  {
+   "t": "Deu R$ 2.340. Ele digitou, sorriu, e virou a tela.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "rui",
+    "cenario": "loja",
+    "cara": "sorriso",
+    "pose": "digita",
+    "objeto": "celular"
+   },
+   "titulo": "R$ 2.340",
+   "clima": "golpe"
+  },
+  {
+   "t": "Seu Jorge viu o comprovante. E entregou as caixas.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "jorge",
+    "com": "rui",
+    "cenario": "loja",
+    "acao": "entrega",
+    "objeto": "caixa",
+    "cara": "sorriso",
+    "cara2": "malicia"
+   }
+  },
+  {
+   "t": "Na segunda-feira, ele conferiu o extrato. Nada. E tinha mais 2 vendas iguais.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "jorge",
+    "cenario": "loja",
+    "cara": "serio>choque",
+    "pose": "segura",
+    "objeto": "documento",
+    "vira": 0.45
+   },
+   "titulo": "3 VENDAS, 0 REAIS",
+   "cor": "vermelho",
+   "pausa": 0.3
+  },
+  {
+   "t": "O aplicativo do homem era falso. Só servia pra fabricar comprovante.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "celular",
+    "fundo": "vermelho"
+   },
+   "titulo": "APP FALSO",
+   "cor": "vermelho"
+  },
+  {
+   "t": "Na delegacia, Helena pediu as câmeras da loja.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "camera",
+    "fundo": "azul"
+   },
+   "clima": "investigacao",
+   "pausa": 0.3
+  },
+  {
+   "t": "Ele usava óculos escuros. Mas esqueceu de esconder o carro.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "carro",
+    "fundo": "azul"
+   },
+   "titulo": "O CARRO",
+   "cor": "amarelo"
+  },
+  {
+   "t": "O carro levou a uma garagem, cheia de ferramentas de 9 lojas.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "helena",
+    "cenario": "delegacia",
+    "cara": "serio",
+    "pose": "mostra",
+    "objeto": "documento"
+   },
+   "titulo": "9 LOJAS",
+   "cor": "vermelho"
+  },
+  {
+   "t": "Ele ainda tentou pagar o advogado com um Pix.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "rui",
+    "cenario": "delegacia",
+    "cara": "sorriso>medo",
+    "pose": "mostra",
+    "objeto": "celular",
+    "vira": 0.7
+   },
+   "clima": "acao"
+  },
+  {
+   "t": "Dessa vez, conferiram o saldo.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "helena",
+    "cenario": "delegacia",
+    "cara": "serio",
+    "pose": "bracos"
+   },
+   "pausa": 0.3
+  }
+ ],
+ "dicas": [
+  {
+   "t": "Vendedor, comprovante não é pagamento. Confira no aplicativo do seu banco.",
+   "titulo": "CONFIRA O SALDO"
+  },
+  {
+   "t": "Só entregue o produto quando o dinheiro aparecer na sua conta.",
+   "titulo": "DEPOIS, ENTREGUE"
+  },
+  {
+   "t": "Aconteceu com você? Guarde as imagens, anote a placa, e registre a ocorrência.",
+   "passos": [
+    "GUARDE AS IMAGENS",
+    "ANOTE A PLACA",
+    "REGISTRE A OCORRÊNCIA"
+   ]
+  }
+ ],
+ "pergunta": {
+  "t": "Você confere o Pix antes de entregar? Mande esse vídeo pra quem trabalha com vendas.",
+  "titulo": "VOCÊ CONFERE\\NO PIX?",
+  "plano": {
+   "tipo": "pessoa",
+   "quem": "jorge",
+   "cenario": "loja",
+   "cara": "serio",
+   "pose": "bracos"
+  }
+ },
+ "capa": {
+  "selo": "GOLPE DO COMPROVANTE",
+  "linhas": [
+   "O PIX NÃO",
+   "CAIU"
+  ],
+  "cor": "vermelho",
+  "cena": {
+   "quem": "jorge",
+   "cenario": "loja",
+   "cara": "choque",
+   "pose": "segura",
+   "objeto": "celular"
+  }
+ },
+ "legenda": {
+  "gancho": "Nome certo, valor certo, hora certa. Só faltava o dinheiro.",
+  "texto": "O comprovante do Pix era tão perfeito que seu Jorge entregou três furadeiras. O aplicativo do cliente só servia para fabricar comprovante.",
+  "dicas": [
+   "Comprovante na tela do cliente não é pagamento",
+   "Confira a entrada no aplicativo do seu banco",
+   "Entregue o produto só depois que o dinheiro cair",
+   "Guarde as imagens das câmeras e registre a ocorrência"
+  ],
+  "pergunta": "Você trabalha com vendas? Já tentaram isso com você? Conte aqui."
+ },
+ "hashtags": [
+  "golpe",
+  "comprovantefalso",
+  "pixfalso",
+  "comercio",
+  "lojista",
+  "vendas",
+  "estelionato",
+  "alerta",
+  "delegacia24h",
+  "animacao3d"
+ ]
+}

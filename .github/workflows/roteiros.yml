@@ -1,0 +1,36 @@
+name: Escrever roteiros
+# Todo dia às 4h20 de Brasília: se houver menos de 6 episódios prontos, a IA gratuita escreve até 2.
+# Cada roteiro novo abre um aviso com o texto, para leitura antes de ir ao ar (cerca de 5 dias depois).
+on:
+  schedule: [{cron: "20 7 * * *"}]
+  workflow_dispatch:
+    inputs:
+      tema: {description: "Tema do episódio. Vazio = próximo tema da lista", type: string, default: ""}
+permissions: {contents: write, issues: write}
+concurrency: {group: roteiros, cancel-in-progress: false}
+jobs:
+  escrever:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTOMATION_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - id: g
+        env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GROQ_API_KEY: "${{ secrets.GROQ_API_KEY }}", GEMINI_MODEL: "${{ vars.GEMINI_MODEL }}", GROQ_MODEL: "${{ vars.GROQ_MODEL }}", TEMA: "${{ inputs.tema }}"}
+        run: if [ -n "$TEMA" ]; then python -m dvh.gerar --tema "$TEMA"; else python -m dvh.gerar --minimo 6 --maximo 2; fi
+      - if: steps.g.outputs.novos != ''
+        run: python -m dvh.validar && bash .github/gravar.sh "Roteiros novos" episodios
+      - name: Mostrar os roteiros novos
+        if: steps.g.outputs.novos != ''
+        env: {GH_TOKEN: "${{ github.token }}", NOVOS: "${{ steps.g.outputs.novos }}"}
+        run: |
+          gh label create roteiro --color 1D76DB --force >/dev/null 2>&1 || true
+          for E in ${NOVOS//,/ }; do python -m dvh.texto "episodios/$E" > t.md; cat t.md >> "$GITHUB_STEP_SUMMARY"; gh issue create --title "Roteiro novo - $E" --label roteiro --body-file t.md; done
+      - name: Avisar se a fila está acabando
+        if: always()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          N=$(python -m dvh.fila resumo 2>/dev/null | sed -n 's/^prontos=//p'); if [ "${N:-0}" -lt 3 ]; then bash .github/avisar.sh fila "Restam só $N episódios prontos" "Confira as chaves GEMINI_API_KEY e GROQ_API_KEY e o workflow Escrever roteiros."; fi

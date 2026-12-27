@@ -1,0 +1,18 @@
+name: Conferir conexão com a Meta
+# Confere token e conta sem publicar. Também libera a trava (data/trava_meta.json) quando a conexão volta.
+on:
+  schedule: [{cron: "10 12 * * 1"}]
+  workflow_dispatch:
+permissions: {contents: write, issues: write}
+jobs:
+  saude:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTOMATION_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - env: {META_IGNORAR_TRAVA: "1", IG_USER_ID: "${{ secrets.IG_USER_ID }}", IG_ACCESS_TOKEN: "${{ secrets.IG_ACCESS_TOKEN }}", EXPECTED_IG_USERNAME: "${{ vars.EXPECTED_IG_USERNAME }}", GH_TOKEN: "${{ github.token }}"}
+        run: |
+          python3 -m dvh.publicar destino | tee -a "$GITHUB_STEP_SUMMARY"; test "${PIPESTATUS[0]}" = 0
+          rm -f data/trava_meta.json; bash .github/gravar.sh "Trava da Meta liberada" data

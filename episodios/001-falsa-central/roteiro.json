@@ -1,0 +1,846 @@
+{
+ "capa": {
+  "selo": "GOLPE DA FALSA CENTRAL",
+  "linhas": [
+   "NÃO ERA",
+   "O BANCO"
+  ],
+  "tam": [
+   320,
+   350
+  ],
+  "cores": [
+   "branco",
+   "amarelo"
+  ],
+  "y": 1250
+ },
+ "titulo": "Ela ligou pro número do cartão. E caiu no golpe.",
+ "arquivo": "dvh-falsa-central",
+ "falas": [
+  {
+   "n": "hook",
+   "t": "Ela ligou pro número que fica atrás do cartão do banco.",
+   "v": 1.03
+  },
+  {
+   "n": "hook2",
+   "t": "E, mesmo assim, quem atendeu foi o golpista.",
+   "v": 1.0
+  },
+  {
+   "n": "neide",
+   "t": "Neide é costureira. Passou nove anos juntando dinheiro pra abrir o próprio ateliê.",
+   "v": 1.06,
+   "pausa": 0.35,
+   "legenda": "Neide é costureira. Passou 9 anos juntando dinheiro pra abrir o próprio ateliê."
+  },
+  {
+   "n": "toca",
+   "t": "Numa quinta-feira, toca o telefone fixo.",
+   "v": 1.04
+  },
+  {
+   "n": "ligou",
+   "t": "Dona Neide? Aqui é da central de segurança do banco. O seu cartão foi clonado!",
+   "voz": "pm_santa",
+   "v": 1.1,
+   "pausa": 0.5
+  },
+  {
+   "n": "conselho",
+   "t": "E foi ele mesmo que deu o conselho: desligue, e ligue pro número atrás do cartão.",
+   "v": 1.07,
+   "pausa": 0.25
+  },
+  {
+   "n": "linha",
+   "t": "Ela desligou. Ele, não. Ficou na linha, em silêncio, esperando ela discar.",
+   "v": 1.03,
+   "pausa": 0.25
+  },
+  {
+   "n": "musica",
+   "t": "Quando ela ligou, ouviu até a musiquinha de espera.",
+   "v": 1.05
+  },
+  {
+   "n": "senha",
+   "t": "Digitou a senha. E cortou o cartão ao meio, como a central mandou.",
+   "v": 1.05,
+   "pausa": 0.4
+  },
+  {
+   "n": "chip",
+   "t": "Só que o chip ficou inteiro. E um motoboy, de crachá, veio buscar.",
+   "v": 1.05
+  },
+  {
+   "n": "perda",
+   "t": "Em quarenta minutos, sumiram vinte e seis mil e quatrocentos reais.",
+   "v": 1.03,
+   "legenda": "Em 40 minutos, sumiram R$ 26.400."
+  },
+  {
+   "n": "nove",
+   "t": "Nove anos de costura.",
+   "v": 0.96,
+   "pausa": 0.25,
+   "legenda": "9 anos de costura."
+  },
+  {
+   "n": "helena",
+   "t": "Na Delegacia Vinte e Quatro Horas, a inspetora Helena perguntou: a senhora ouviu algum barulho, durante a ligação?",
+   "v": 1.08,
+   "pausa": 0.55
+  },
+  {
+   "n": "galo",
+   "t": "Neide pensou. E lembrou. No meio do atendimento do banco, cantou um galo.",
+   "v": 1.02,
+   "pausa": 0.25
+  },
+  {
+   "n": "camera",
+   "t": "As câmeras da rua mostraram a placa da moto.",
+   "v": 1.06,
+   "pausa": 1.5
+  },
+  {
+   "n": "operadora",
+   "t": "E, com ordem da Justiça, a operadora mostrou de onde saiu a ligação. Uma vila, com cinco casas iguais.",
+   "v": 1.08,
+   "legenda": "E, com ordem da Justiça, a operadora mostrou de onde saiu a ligação. Uma vila, com 5 casas iguais."
+  },
+  {
+   "n": "espera",
+   "t": "Qual delas? Helena parou na calçada. E esperou.",
+   "v": 1.0,
+   "pausa": 0.2
+  },
+  {
+   "n": "casa",
+   "t": "Casa três.",
+   "v": 0.95,
+   "pausa": 2.3
+  },
+  {
+   "n": "central",
+   "t": "A central de segurança do banco era um quarto, com um painel de papelão, e uma caixinha de som.",
+   "v": 1.06,
+   "pausa": 0.35
+  },
+  {
+   "n": "preso",
+   "t": "O falso atendente foi preso.",
+   "v": 1.03,
+   "pausa": 0.2
+  },
+  {
+   "n": "motoboy",
+   "t": "O motoboy disse que só foi buscar. Responde pelo mesmo crime.",
+   "v": 1.04
+  },
+  {
+   "n": "pena",
+   "t": "Fraude eletrônica: de quatro a oito anos de reclusão.",
+   "v": 1.05,
+   "pausa": 0.25,
+   "legenda": "Fraude eletrônica: de 4 a 8 anos de reclusão."
+  },
+  {
+   "n": "dica",
+   "t": "Banco não manda ninguém buscar o seu cartão. Nunca!",
+   "voz": "pf_dora",
+   "v": 1.04,
+   "pausa": 0.35
+  },
+  {
+   "n": "outro",
+   "t": "Ligaram do banco? Desligue. E confirme de outro aparelho.",
+   "voz": "pf_dora",
+   "v": 1.05
+  },
+  {
+   "n": "caiu",
+   "t": "Caiu no golpe? Bloqueie o cartão na hora, conteste no banco, e registre a ocorrência.",
+   "voz": "pf_dora",
+   "v": 1.06
+  },
+  {
+   "n": "cta",
+   "t": "Já tentaram esse golpe com você? Conte aqui. E mande esse vídeo pra quem ainda tem telefone fixo.",
+   "v": 1.06,
+   "pausa": 0.3
+  },
+  {
+   "n": "ficcao",
+   "t": "Esta história é uma obra de ficção.",
+   "v": 1.1,
+   "pausa": 0.2
+  },
+  {
+   "n": "siga",
+   "t": "Siga o canal, para você não cair em novos golpes!",
+   "voz": "pf_dora",
+   "v": 1.03,
+   "pausa": 0.3
+  }
+ ],
+ "cauda": 1.2,
+ "planos": [
+  {
+   "n": "hook",
+   "fala": "hook"
+  },
+  {
+   "n": "hook2",
+   "fala": "hook2",
+   "em": -0.12
+  },
+  {
+   "n": "neide",
+   "fala": "neide",
+   "em": -0.25
+  },
+  {
+   "n": "toca",
+   "fala": "toca"
+  },
+  {
+   "n": "ligou",
+   "fala": "ligou",
+   "em": -0.15
+  },
+  {
+   "n": "conselho",
+   "fala": "conselho",
+   "em": -0.15
+  },
+  {
+   "n": "linha",
+   "fala": "linha",
+   "em": -0.2
+  },
+  {
+   "n": "musica",
+   "fala": "musica"
+  },
+  {
+   "n": "senha",
+   "fala": "senha",
+   "em": -0.25
+  },
+  {
+   "n": "corta",
+   "fala": "senha",
+   "frac": 0.36
+  },
+  {
+   "n": "chip",
+   "fala": "chip"
+  },
+  {
+   "n": "entrega",
+   "fala": "chip",
+   "frac": 0.44
+  },
+  {
+   "n": "perda",
+   "fala": "perda"
+  },
+  {
+   "n": "nove",
+   "fala": "nove",
+   "em": -0.15
+  },
+  {
+   "n": "fachada",
+   "fala": "helena",
+   "em": -0.4
+  },
+  {
+   "n": "helena",
+   "fala": "helena",
+   "frac": 0.33
+  },
+  {
+   "n": "lembra",
+   "fala": "galo",
+   "em": -0.15
+  },
+  {
+   "n": "galo",
+   "fala": "galo",
+   "frac": 0.72
+  },
+  {
+   "n": "camera",
+   "fala": "camera",
+   "em": -0.2
+  },
+  {
+   "n": "rastro",
+   "fala": "operadora"
+  },
+  {
+   "n": "vila",
+   "fala": "operadora",
+   "frac": 0.64
+  },
+  {
+   "n": "espera",
+   "fala": "espera"
+  },
+  {
+   "n": "casa",
+   "fala": "casa",
+   "em": -2.0
+  },
+  {
+   "n": "central",
+   "fala": "central",
+   "em": -0.2
+  },
+  {
+   "n": "preso",
+   "fala": "preso",
+   "em": -0.2
+  },
+  {
+   "n": "motoboy",
+   "fala": "motoboy"
+  },
+  {
+   "n": "pena",
+   "fala": "pena",
+   "em": -0.2
+  },
+  {
+   "n": "dica",
+   "fala": "dica",
+   "em": -0.3
+  },
+  {
+   "n": "outro",
+   "fala": "outro"
+  },
+  {
+   "n": "caiu",
+   "fala": "caiu"
+  },
+  {
+   "n": "cta",
+   "fala": "cta",
+   "em": -0.25
+  },
+  {
+   "n": "ficcao",
+   "fala": "ficcao",
+   "em": -0.15
+  },
+  {
+   "n": "siga",
+   "fala": "siga",
+   "em": -0.2
+  }
+ ],
+ "titulos": [
+  {
+   "plano": "hook",
+   "em": 0.0,
+   "estilo": "titulo",
+   "y": 290,
+   "t": "ELA LIGOU\\NPRO BANCO",
+   "tags": "\\fs165"
+  },
+  {
+   "plano": "hook2",
+   "em": 0.7,
+   "estilo": "titulo",
+   "y": 1258,
+   "t": "E CAIU NO GOLPE",
+   "tags": "\\fs140\\c&H5A4AFF&"
+  },
+  {
+   "plano": "neide",
+   "em": 0.3,
+   "estilo": "faixa",
+   "y": 300,
+   "t": "UMA SEMANA ANTES"
+  },
+  {
+   "plano": "neide",
+   "em": 1.2,
+   "estilo": "faixa",
+   "y": 420,
+   "t": "NEIDE, COSTUREIRA"
+  },
+  {
+   "plano": "ligou",
+   "em": 0.3,
+   "estilo": "faixa",
+   "y": 1230,
+   "t": "O “ATENDENTE”"
+  },
+  {
+   "plano": "linha",
+   "em": 1.2,
+   "estilo": "titulo",
+   "y": 215,
+   "t": "LINHA PRESA",
+   "tags": "\\fs190\\c&H5A4AFF&"
+  },
+  {
+   "plano": "senha",
+   "em": 0.35,
+   "estilo": "titulo",
+   "y": 1230,
+   "t": "* * * *",
+   "tags": "\\fs240\\c&H33D6FF&"
+  },
+  {
+   "plano": "chip",
+   "em": 0.5,
+   "estilo": "titulo",
+   "y": 230,
+   "t": "CHIP INTEIRO",
+   "tags": "\\fs180\\c&H33D6FF&"
+  },
+  {
+   "plano": "perda",
+   "em": 0.4,
+   "estilo": "titulo",
+   "y": 230,
+   "t": "40 MINUTOS",
+   "tags": "\\fs170\\c&H5A4AFF&"
+  },
+  {
+   "plano": "helena",
+   "em": 0.2,
+   "estilo": "faixa",
+   "y": 260,
+   "t": "INSPETORA HELENA"
+  },
+  {
+   "plano": "galo",
+   "em": 0.15,
+   "estilo": "titulo",
+   "y": 250,
+   "t": "UM GALO?!",
+   "tags": "\\fs230\\frz-5\\c&H33D6FF&"
+  },
+  {
+   "plano": "camera",
+   "em": 0.0,
+   "estilo": "faixa",
+   "y": 240,
+   "t": "CÂMERA 02 • GRAVANDO"
+  },
+  {
+   "plano": "rastro",
+   "em": 0.3,
+   "estilo": "titulo",
+   "y": 260,
+   "t": "SIGA A LIGAÇÃO",
+   "tags": "\\fs150\\c&H33D6FF&"
+  },
+  {
+   "plano": "vila",
+   "em": 0.4,
+   "estilo": "titulo",
+   "y": 300,
+   "t": "QUAL DELAS?",
+   "tags": "\\fs180"
+  },
+  {
+   "plano": "casa",
+   "em": 2.0,
+   "estilo": "titulo",
+   "y": 300,
+   "t": "CASA 3",
+   "tags": "\\fs250\\c&H33D6FF&"
+  },
+  {
+   "plano": "central",
+   "em": 2.8,
+   "estilo": "titulo",
+   "y": 270,
+   "t": "A “CENTRAL”",
+   "tags": "\\fs180\\c&H33D6FF&"
+  },
+  {
+   "plano": "motoboy",
+   "em": 0.3,
+   "ate": 1.9,
+   "estilo": "titulo",
+   "y": 280,
+   "t": "“SÓ FUI BUSCAR”",
+   "tags": "\\fs140"
+  },
+  {
+   "plano": "motoboy",
+   "em": 2.0,
+   "estilo": "titulo",
+   "y": 280,
+   "t": "MESMO CRIME",
+   "tags": "\\fs190\\frz-4\\c&H5A4AFF&"
+  },
+  {
+   "plano": "pena",
+   "em": 0.3,
+   "estilo": "titulo",
+   "y": 260,
+   "t": "4 A 8 ANOS",
+   "tags": "\\fs200\\c&H33D6FF&"
+  },
+  {
+   "plano": "pena",
+   "em": 0.7,
+   "estilo": "faixa",
+   "y": 420,
+   "t": "ART. 171, § 2º-A, CP"
+  },
+  {
+   "plano": "dica",
+   "em": 0.3,
+   "estilo": "titulo",
+   "y": 280,
+   "t": "BANCO NÃO\\NBUSCA CARTÃO",
+   "tags": "\\fs140\\c&H33D6FF&"
+  },
+  {
+   "plano": "outro",
+   "em": 1.2,
+   "estilo": "titulo",
+   "y": 260,
+   "t": "DESLIGUE",
+   "tags": "\\fs220\\c&H5A4AFF&"
+  },
+  {
+   "plano": "outro",
+   "em": 2.0,
+   "estilo": "faixa",
+   "y": 430,
+   "t": "LIGUE DE OUTRO APARELHO"
+  },
+  {
+   "plano": "caiu",
+   "em": 1.0,
+   "estilo": "faixa",
+   "y": 190,
+   "t": "1. BLOQUEIE O CARTÃO"
+  },
+  {
+   "plano": "caiu",
+   "em": 2.3,
+   "estilo": "faixa",
+   "y": 308,
+   "t": "2. CONTESTE NO BANCO"
+  },
+  {
+   "plano": "caiu",
+   "em": 3.5,
+   "estilo": "faixa",
+   "y": 426,
+   "t": "3. REGISTRE A OCORRÊNCIA"
+  },
+  {
+   "plano": "cta",
+   "em": 0.2,
+   "estilo": "titulo",
+   "y": 270,
+   "t": "JÁ TENTARAM\\NCOM VOCÊ?",
+   "tags": "\\fs150\\c&H33D6FF&"
+  },
+  {
+   "plano": "ficcao",
+   "em": 0.1,
+   "estilo": "legal",
+   "y": 230,
+   "t": "Esta história é uma obra de ficção.\\NQualquer semelhança com pessoas ou fatos\\Nreais é mera coincidência."
+  },
+  {
+   "plano": "siga",
+   "em": 0.1,
+   "estilo": "titulo",
+   "y": 270,
+   "t": "SIGA O CANAL",
+   "tags": "\\fs190\\c&H33D6FF&"
+  },
+  {
+   "plano": "siga",
+   "em": 1.2,
+   "estilo": "faixa",
+   "y": 430,
+   "t": "NÃO CAIA EM NOVOS GOLPES"
+  }
+ ],
+ "sons": [
+  {
+   "plano": "hook",
+   "em": 0.0,
+   "s": "teclas",
+   "n": 5,
+   "g": 0.5
+  },
+  {
+   "plano": "hook2",
+   "em": 0,
+   "s": "impacto",
+   "g": 0.8
+  },
+  {
+   "plano": "toca",
+   "em": 0.7,
+   "s": "toque"
+  },
+  {
+   "plano": "toca",
+   "em": 2.1,
+   "s": "toque"
+  },
+  {
+   "plano": "ligou",
+   "em": 0,
+   "s": "whoosh"
+  },
+  {
+   "plano": "linha",
+   "em": 1.15,
+   "s": "impacto",
+   "g": 0.7
+  },
+  {
+   "plano": "linha",
+   "em": 2.2,
+   "s": "coracao",
+   "n": 3
+  },
+  {
+   "plano": "musica",
+   "em": 0.2,
+   "s": "espera",
+   "n": 3.2
+  },
+  {
+   "plano": "senha",
+   "em": 0.3,
+   "s": "teclas",
+   "n": 4
+  },
+  {
+   "plano": "corta",
+   "em": 0.9,
+   "s": "tesoura",
+   "g": 1.6
+  },
+  {
+   "plano": "chip",
+   "em": 0.5,
+   "s": "notificacao",
+   "g": 0.7
+  },
+  {
+   "plano": "entrega",
+   "em": 0,
+   "s": "motor",
+   "n": 1.6,
+   "g": 0.5
+  },
+  {
+   "plano": "perda",
+   "em": 0.3,
+   "s": "contador",
+   "n": 26
+  },
+  {
+   "plano": "perda",
+   "em": 0.4,
+   "s": "caixa"
+  },
+  {
+   "plano": "perda",
+   "em": 1.4,
+   "s": "caixa"
+  },
+  {
+   "plano": "perda",
+   "em": 2.4,
+   "s": "caixa"
+  },
+  {
+   "plano": "nove",
+   "em": 0,
+   "s": "desliga"
+  },
+  {
+   "plano": "fachada",
+   "em": 0,
+   "s": "trovao"
+  },
+  {
+   "plano": "fachada",
+   "em": 0,
+   "s": "chuva",
+   "n": 3
+  },
+  {
+   "plano": "galo",
+   "em": 0.55,
+   "s": "galo",
+   "g": 1.0
+  },
+  {
+   "plano": "camera",
+   "em": 0.1,
+   "s": "motor",
+   "n": 2.4
+  },
+  {
+   "plano": "camera",
+   "em": 1.5,
+   "s": "pop"
+  },
+  {
+   "plano": "rastro",
+   "em": 0.4,
+   "s": "radar"
+  },
+  {
+   "plano": "rastro",
+   "em": 1.6,
+   "s": "radar"
+  },
+  {
+   "plano": "rastro",
+   "em": 2.8,
+   "s": "radar"
+  },
+  {
+   "plano": "espera",
+   "em": 0.2,
+   "s": "relogio",
+   "n": 6
+  },
+  {
+   "plano": "casa",
+   "em": 0.1,
+   "s": "galo",
+   "g": 1.7
+  },
+  {
+   "plano": "casa",
+   "em": 2.0,
+   "s": "impacto"
+  },
+  {
+   "plano": "central",
+   "em": 0.2,
+   "s": "espera",
+   "n": 3.4,
+   "g": 0.6
+  },
+  {
+   "plano": "preso",
+   "em": 0,
+   "s": "impacto"
+  },
+  {
+   "plano": "preso",
+   "em": 0,
+   "s": "sirene",
+   "n": 3
+  },
+  {
+   "plano": "motoboy",
+   "em": 2.0,
+   "s": "impacto",
+   "g": 0.7
+  },
+  {
+   "plano": "pena",
+   "em": 0,
+   "s": "grade"
+  },
+  {
+   "plano": "outro",
+   "em": 1.2,
+   "s": "impacto",
+   "g": 0.5
+  },
+  {
+   "plano": "caiu",
+   "em": 1.0,
+   "s": "pop"
+  },
+  {
+   "plano": "caiu",
+   "em": 2.3,
+   "s": "pop"
+  },
+  {
+   "plano": "caiu",
+   "em": 3.5,
+   "s": "pop"
+  },
+  {
+   "plano": "cta",
+   "em": 0.4,
+   "s": "toque",
+   "g": 0.6
+  },
+  {
+   "plano": "ficcao",
+   "em": 0,
+   "s": "chuva",
+   "n": 4
+  },
+  {
+   "plano": "ficcao",
+   "em": 0.9,
+   "s": "galo",
+   "g": 0.35
+  },
+  {
+   "plano": "siga",
+   "em": 0.1,
+   "s": "notificacao"
+  }
+ ],
+ "trilha": {
+  "hook": "misterio",
+  "hook2": "golpe",
+  "neide": "memoria",
+  "toca": "memoria",
+  "ligou": "golpe",
+  "conselho": "golpe",
+  "linha": "golpe",
+  "musica": "silencio",
+  "senha": "golpe",
+  "corta": "golpe",
+  "chip": "golpe",
+  "entrega": "golpe",
+  "perda": "golpe",
+  "nove": "silencio",
+  "fachada": "investigacao",
+  "helena": "investigacao",
+  "lembra": "misterio",
+  "galo": "silencio",
+  "camera": "investigacao",
+  "rastro": "investigacao",
+  "vila": "investigacao",
+  "espera": "silencio",
+  "casa": "silencio",
+  "central": "misterio",
+  "preso": "acao",
+  "motoboy": "acao",
+  "pena": "investigacao",
+  "dica": "misterio",
+  "outro": "misterio",
+  "caiu": "misterio",
+  "cta": "misterio",
+  "ficcao": "misterio",
+  "siga": "misterio"
+ }
+}

@@ -1,0 +1,14 @@
+name: Preparar o estúdio
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with: {python-version: "3.12", cache: pip}
+    - uses: actions/cache@v4
+      with: {path: "${{ env.DVH_TOOLS }}", key: "ferramentas-${{ hashFiles('motor/preparar.sh') }}"}
+    - shell: bash
+      run: |
+        sudo apt-get update -q; sudo apt-get install -y -q ffmpeg imagemagick espeak-ng >/dev/null
+        mkdir -p ~/.local/share/fonts; B=https://raw.githubusercontent.com/google/fonts/main/ofl
+        curl -fsSL --retry 3 -o ~/.local/share/fonts/Anton-Regular.ttf "$B/anton/Anton-Regular.ttf"; curl -fsSL --retry 3 -o ~/.local/share/fonts/Montserrat.ttf "$B/montserrat/Montserrat%5Bwght%5D.ttf"; fc-cache -f; fc-list | grep -c -E "Anton|Montserrat"
+        pip install -q -r requirements.txt; bash motor/preparar.sh; google-chrome --version

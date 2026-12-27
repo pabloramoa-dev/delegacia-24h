@@ -1,0 +1,306 @@
+{
+ "id": "002-casa-de-praia",
+ "origem": "equipe",
+ "titulo": "A família chegou na casa de praia. O dono abriu a porta.",
+ "lei": "fraude_eletronica",
+ "placa": "",
+ "presos": [
+  "caio"
+ ],
+ "elenco": {
+  "renata": {
+   "pele": "morena",
+   "cabelo": "castanho",
+   "penteado": "long",
+   "roupa": "#e8604a",
+   "calca": "#35507a",
+   "voz": "pf_dora"
+  },
+  "dono": {
+   "pele": "clara",
+   "cabelo": "branco",
+   "penteado": "calvo",
+   "roupa": "#7fa3bf",
+   "extras": [
+    "bigode",
+    "forte"
+   ],
+   "voz": "pm_santa"
+  },
+  "caio": {
+   "pele": "media",
+   "cabelo": "preto",
+   "penteado": "capuz",
+   "chapeu": "#2b2f3a",
+   "roupa": "#2b2f3a",
+   "voz": "pm_santa"
+  }
+ },
+ "cenas": [
+  {
+   "t": "A família chegou na casa de praia às 9 da noite, com as malas na mão.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "renata",
+    "cenario": "frente",
+    "cara": "feliz>serio",
+    "pose": "segura",
+    "objeto": "sacola",
+    "camera": "medio"
+   },
+   "titulo": "FÉRIAS PAGAS",
+   "clima": "misterio"
+  },
+  {
+   "t": "O dono abriu a porta, de pijama. E perguntou: quem são vocês?",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "renata",
+    "com": "dono",
+    "cenario": "frente",
+    "acao": "conversa",
+    "cara": "choque",
+    "cara2": "serio"
+   },
+   "titulo": "QUEM SÃO VOCÊS?",
+   "cor": "vermelho"
+  },
+  {
+   "t": "3 semanas antes, Renata achou o anúncio perfeito.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "renata",
+    "cenario": "sala",
+    "cara": "sorriso",
+    "pose": "digita",
+    "objeto": "celular"
+   },
+   "faixa": "3 SEMANAS ANTES",
+   "clima": "memoria",
+   "pausa": 0.35
+  },
+  {
+   "t": "Casa inteira, de frente pro mar, pela metade do preço.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "casa",
+    "fundo": "amarelo"
+   },
+   "titulo": "METADE DO PREÇO",
+   "cor": "verde"
+  },
+  {
+   "t": "As fotos eram lindas. O anfitrião, simpático. E tinha pressa.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Caio Temporada",
+    "foto": "cinza",
+    "msgs": [
+     {
+      "eu": 0,
+      "txt": "Tem mais 2 famílias querendo"
+     },
+     {
+      "eu": 0,
+      "txt": "Mas gostei de vocês"
+     },
+     {
+      "eu": 0,
+      "txt": "Se pagar hoje, eu seguro",
+      "cor": "vermelho"
+     }
+    ],
+    "luz": "golpe"
+   },
+   "clima": "golpe"
+  },
+  {
+   "t": "Ela pediu pra pagar pelo site. Ele deu uma desculpa.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Caio Temporada",
+    "foto": "cinza",
+    "msgs": [
+     {
+      "eu": 1,
+      "txt": "Posso pagar pelo site?"
+     },
+     {
+      "eu": 0,
+      "txt": "O site cobra taxa alta"
+     },
+     {
+      "eu": 0,
+      "txt": "Faz direto no Pix",
+      "cor": "vermelho"
+     }
+    ],
+    "luz": "golpe"
+   }
+  },
+  {
+   "t": "Renata pagou R$ 3.600. O décimo terceiro inteiro.",
+   "plano": {
+    "tipo": "saldo",
+    "de": 3600,
+    "para": 0,
+    "linhas": [
+     [
+      "Pix enviado",
+      "- R$ 3.600"
+     ]
+    ]
+   },
+   "titulo": "PIX ENVIADO",
+   "cor": "vermelho"
+  },
+  {
+   "t": "Na porta da casa, ela mostrou a conversa. O dono nunca tinha alugado nada.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "dono",
+    "cenario": "frente",
+    "cara": "serio>choque",
+    "pose": "mostra",
+    "objeto": "celular"
+   },
+   "clima": "memoria",
+   "pausa": 0.3
+  },
+  {
+   "t": "As fotos tinham sido copiadas de um anúncio de venda antigo.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "camera",
+    "fundo": "azul"
+   },
+   "titulo": "FOTOS ROUBADAS"
+  },
+  {
+   "t": "A família dormiu no carro. No dia seguinte, foi pra delegacia.",
+   "plano": {
+    "tipo": "fachada"
+   },
+   "clima": "investigacao",
+   "pausa": 0.3
+  },
+  {
+   "t": "A inspetora Helena reparou em um detalhe: a mesma casa aparecia em 4 cidades diferentes.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "helena",
+    "cenario": "delegacia",
+    "cara": "serio",
+    "pose": "mostra",
+    "objeto": "documento"
+   },
+   "faixa": "INSPETORA HELENA",
+   "titulo": "4 CIDADES"
+  },
+  {
+   "t": "Com ordem da Justiça, o banco entregou o caminho do Pix.",
+   "plano": {
+    "tipo": "rastro",
+    "nos": [
+     "RENATA",
+     "CONTA 1",
+     "CONTA 2",
+     "CAIO"
+    ]
+   }
+  },
+  {
+   "t": "Caio estava num quarto, respondendo outras 11 famílias.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "caio",
+    "cenario": "esconderijo",
+    "cara": "malicia",
+    "pose": "digita",
+    "objeto": "celular",
+    "camera": "medio"
+   },
+   "titulo": "11 FAMÍLIAS",
+   "cor": "vermelho",
+   "clima": "acao"
+  },
+  {
+   "t": "Dessa vez, quem chegou sem avisar foi a polícia.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "helena",
+    "com": "caio",
+    "cenario": "esconderijo",
+    "acao": "prende"
+   },
+   "pausa": 0.25
+  }
+ ],
+ "dicas": [
+  {
+   "t": "Aluguel de temporada? Pague só dentro da plataforma.",
+   "titulo": "NÃO PAGUE\\NPOR FORA",
+   "cor": "vermelho"
+  },
+  {
+   "t": "Pesquise as fotos na internet, e peça uma chamada de vídeo dentro da casa.",
+   "titulo": "PEÇA VÍDEO"
+  },
+  {
+   "t": "Caiu no golpe? Avise o banco, peça o MED, e registre a ocorrência.",
+   "passos": [
+    "AVISE O BANCO",
+    "PEÇA O MED",
+    "REGISTRE A OCORRÊNCIA"
+   ]
+  }
+ ],
+ "pergunta": {
+  "t": "Você já viu um anúncio bom demais? Conte aqui. E mande pra quem vai viajar nas férias.",
+  "titulo": "BOM DEMAIS\\NPRA SER VERDADE?",
+  "plano": {
+   "tipo": "pessoa",
+   "quem": "renata",
+   "cenario": "sala",
+   "cara": "serio",
+   "pose": "fala"
+  }
+ },
+ "capa": {
+  "selo": "GOLPE DO ALUGUEL",
+  "linhas": [
+   "A CASA",
+   "TINHA DONO"
+  ],
+  "cor": "amarelo",
+  "cena": {
+   "quem": "renata",
+   "cenario": "frente",
+   "cara": "choque",
+   "pose": "segura",
+   "objeto": "casa"
+  }
+ },
+ "legenda": {
+  "gancho": "A família chegou de mala na mão. E o dono da casa abriu a porta de pijama.",
+  "texto": "Casa inteira, de frente pro mar, pela metade do preço. As fotos eram de verdade. O anfitrião, não.",
+  "dicas": [
+   "Pague só dentro da plataforma, nunca por fora",
+   "Pesquise as fotos na internet antes de fechar",
+   "Peça uma chamada de vídeo dentro do imóvel",
+   "Caiu? Avise o banco, peça o MED (até 80 dias) e registre a ocorrência"
+  ],
+  "pergunta": "Você já desconfiou de um anúncio de temporada? Conte aqui e mande para quem vai viajar."
+ },
+ "hashtags": [
+  "golpe",
+  "aluguelportemporada",
+  "ferias",
+  "praia",
+  "golpedopix",
+  "estelionato",
+  "alerta",
+  "delegacia24h",
+  "animacao3d"
+ ]
+}

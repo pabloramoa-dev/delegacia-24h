@@ -1,0 +1,326 @@
+{
+ "id": "006-curtir-videos",
+ "origem": "equipe",
+ "titulo": "Pagavam para curtir vídeos. Até ela querer sacar.",
+ "lei": "fraude_eletronica",
+ "presos": [
+  "igor"
+ ],
+ "elenco": {
+  "carla": {
+   "pele": "escura",
+   "cabelo": "castanho",
+   "penteado": "rabo",
+   "roupa": "#f08a3a",
+   "calca": "#3a4a6a",
+   "voz": "pf_dora"
+  },
+  "igor": {
+   "pele": "media",
+   "cabelo": "ruivo",
+   "penteado": "social",
+   "roupa": "#30343e",
+   "extras": [
+    "headset",
+    "oculos"
+   ],
+   "voz": "pm_santa"
+  }
+ },
+ "cenas": [
+  {
+   "t": "Carla ganhava R$ 20 pra curtir um vídeo. E caía na conta, de verdade.",
+   "plano": {
+    "tipo": "saldo",
+    "de": 0,
+    "para": 20,
+    "linhas": [
+     [
+      "Pix recebido",
+      "+ R$ 20"
+     ]
+    ],
+    "rotulo": "Conta da Carla"
+   },
+   "titulo": "DINHEIRO FÁCIL",
+   "cor": "verde",
+   "clima": "memoria"
+  },
+  {
+   "t": "Em 5 dias, ela perdeu tudo o que tinha guardado.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "carla",
+    "cenario": "sala",
+    "cara": "choque",
+    "pose": "segura",
+    "objeto": "celular",
+    "treme": 1
+   },
+   "titulo": "5 DIAS DEPOIS",
+   "cor": "vermelho",
+   "clima": "golpe"
+  },
+  {
+   "t": "Desempregada há 4 meses, ela recebeu uma mensagem de uma agência.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "carla",
+    "cenario": "sala",
+    "cara": "triste>sorriso",
+    "pose": "digita",
+    "objeto": "celular",
+    "vira": 0.6
+   },
+   "faixa": "CARLA, DESEMPREGADA",
+   "clima": "memoria",
+   "pausa": 0.35
+  },
+  {
+   "t": "O trabalho era simples: curtir, tirar um print, e receber.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Agência Digital",
+    "foto": "mulher",
+    "msgs": [
+     {
+      "eu": 0,
+      "txt": "Tarefa 1: curta o vídeo"
+     },
+     {
+      "eu": 1,
+      "txt": "Feito!"
+     },
+     {
+      "eu": 0,
+      "txt": "Pix de R$ 20 enviado",
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "t": "No terceiro dia, veio a tarefa especial.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Agência Digital",
+    "foto": "mulher",
+    "msgs": [
+     {
+      "eu": 0,
+      "txt": "Agora você é nível VIP",
+      "cor": "verde"
+     },
+     {
+      "eu": 0,
+      "txt": "Deposite R$ 200"
+     },
+     {
+      "eu": 0,
+      "txt": "Receba R$ 320 em 1 hora",
+      "cor": "vermelho"
+     }
+    ],
+    "luz": "golpe"
+   },
+   "titulo": "NÍVEL VIP",
+   "clima": "golpe"
+  },
+  {
+   "t": "Ela depositou. E recebeu mesmo.",
+   "plano": {
+    "tipo": "saldo",
+    "de": 200,
+    "para": 320,
+    "linhas": [
+     [
+      "Pix recebido",
+      "+ R$ 320"
+     ]
+    ],
+    "rotulo": "Saldo VIP"
+   },
+   "cor": "verde"
+  },
+  {
+   "t": "Era a isca. Aí, os valores foram subindo.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "dinheiro",
+    "fundo": "vermelho"
+   },
+   "titulo": "A ISCA",
+   "cor": "vermelho"
+  },
+  {
+   "t": "Primeiro, R$ 800. Depois, R$ 2.000. Depois, R$ 4.500. E o saldo na tela só crescia.",
+   "plano": {
+    "tipo": "saldo",
+    "de": 1000,
+    "para": 11800,
+    "linhas": [
+     [
+      "Tarefa VIP",
+      "+ R$ 1.300"
+     ],
+     [
+      "Tarefa VIP",
+      "+ R$ 3.200"
+     ],
+     [
+      "Tarefa VIP",
+      "+ R$ 7.300"
+     ]
+    ],
+    "rotulo": "Saldo VIP"
+   }
+  },
+  {
+   "t": "Quando ela tentou sacar, apareceu uma taxa. De R$ 3.000.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Agência Digital",
+    "foto": "mulher",
+    "msgs": [
+     {
+      "eu": 1,
+      "txt": "Quero sacar tudo"
+     },
+     {
+      "eu": 0,
+      "txt": "Pague a taxa de R$ 3.000",
+      "cor": "vermelho"
+     },
+     {
+      "eu": 0,
+      "txt": "Senão, a conta é bloqueada",
+      "cor": "vermelho"
+     }
+    ],
+    "luz": "golpe"
+   },
+   "titulo": "SAQUE BLOQUEADO",
+   "cor": "vermelho"
+  },
+  {
+   "t": "O saldo nunca existiu. Era só um número numa tela.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "carla",
+    "cenario": "sala",
+    "cara": "triste",
+    "pose": "abatido",
+    "luz": "triste"
+   },
+   "clima": "silencio",
+   "pausa": 0.35
+  },
+  {
+   "t": "A inspetora Helena entrou no grupo. Tinha 80 pessoas comemorando os ganhos.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "helena",
+    "cenario": "delegacia",
+    "cara": "serio",
+    "pose": "digita",
+    "objeto": "celular"
+   },
+   "faixa": "INSPETORA HELENA",
+   "clima": "investigacao"
+  },
+  {
+   "t": "76 eram o mesmo homem.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "igor",
+    "cenario": "esconderijo",
+    "cara": "malicia",
+    "pose": "digita",
+    "objeto": "celular",
+    "camera": "medio"
+   },
+   "titulo": "76 PERFIS FALSOS",
+   "cor": "vermelho",
+   "clima": "acao",
+   "pausa": 0.3
+  },
+  {
+   "t": "Pela primeira vez, ele recebeu uma tarefa. Levantar as mãos.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "helena",
+    "com": "igor",
+    "cenario": "esconderijo",
+    "acao": "prende"
+   },
+   "pausa": 0.25
+  }
+ ],
+ "dicas": [
+  {
+   "t": "Trabalho de verdade paga você. Nunca cobra depósito.",
+   "titulo": "EMPREGO NÃO\\NCOBRA",
+   "cor": "vermelho"
+  },
+  {
+   "t": "O primeiro pagamento é a isca. Recebeu dinheiro de estranho? Desconfie.",
+   "titulo": "É A ISCA"
+  },
+  {
+   "t": "Caiu no golpe? Pare de pagar, avise o banco, e registre a ocorrência.",
+   "passos": [
+    "PARE DE PAGAR",
+    "AVISE O BANCO",
+    "REGISTRE A OCORRÊNCIA"
+   ]
+  }
+ ],
+ "pergunta": {
+  "t": "Você já recebeu essa proposta? Conte aqui. E mande pra quem está procurando emprego.",
+  "titulo": "JÁ TE CHAMARAM\\NPRA ISSO?",
+  "plano": {
+   "tipo": "pessoa",
+   "quem": "carla",
+   "cenario": "sala",
+   "cara": "serio",
+   "pose": "fala"
+  }
+ },
+ "capa": {
+  "selo": "GOLPE DAS TAREFAS",
+  "linhas": [
+   "R$ 20 POR",
+   "CURTIDA"
+  ],
+  "cor": "verde",
+  "cena": {
+   "quem": "carla",
+   "cenario": "sala",
+   "cara": "choque",
+   "pose": "segura",
+   "objeto": "dinheiro"
+  }
+ },
+ "legenda": {
+  "gancho": "R$ 20 para curtir um vídeo. E o dinheiro caía mesmo. No começo.",
+  "texto": "Carla estava desempregada e a proposta parecia perfeita. O primeiro pagamento era real. Todo o resto era isca.",
+  "dicas": [
+   "Emprego de verdade nunca cobra depósito",
+   "Pagamento pequeno no começo serve para ganhar a sua confiança",
+   "Saldo na tela de um site não é dinheiro na conta",
+   "Caiu? Pare de pagar, avise o banco, peça o MED (até 80 dias) e registre a ocorrência"
+  ],
+  "pergunta": "Você já recebeu essa proposta? Conte aqui e mande para quem procura emprego."
+ },
+ "hashtags": [
+  "golpe",
+  "golpedastarefas",
+  "rendaextra",
+  "emprego",
+  "trabalhoemcasa",
+  "golpedopix",
+  "alerta",
+  "delegacia24h",
+  "animacao3d"
+ ]
+}

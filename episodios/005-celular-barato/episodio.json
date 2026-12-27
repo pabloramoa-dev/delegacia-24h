@@ -1,0 +1,299 @@
+{
+ "id": "005-celular-barato",
+ "origem": "equipe",
+ "titulo": "Ele comprou um celular barato. E ganhou um processo.",
+ "lei": "receptacao_culposa",
+ "placa": "",
+ "presos": [],
+ "elenco": {
+  "leo": {
+   "pele": "morena",
+   "cabelo": "preto",
+   "penteado": "curly",
+   "roupa": "#f0b840",
+   "calca": "#35507a",
+   "voz": "pm_santa"
+  },
+  "vendedor": {
+   "pele": "clara",
+   "cabelo": "castanho",
+   "penteado": "cap",
+   "chapeu": "#30343e",
+   "roupa": "#7a2a34",
+   "extras": [
+    "barba"
+   ],
+   "voz": "pm_santa"
+  },
+  "ana": {
+   "pele": "escura",
+   "cabelo": "preto",
+   "penteado": "long",
+   "roupa": "#e07aa0",
+   "calca": "#40405a",
+   "voz": "pf_dora"
+  }
+ },
+ "cenas": [
+  {
+   "t": "Léo pagou R$ 400 num celular que custa R$ 5.000. Achou que era sorte.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "leo",
+    "cenario": "palco",
+    "cara": "feliz",
+    "pose": "mostra",
+    "objeto": "celular",
+    "fundo": "amarelo"
+   },
+   "titulo": "R$ 400",
+   "cor": "verde",
+   "clima": "misterio"
+  },
+  {
+   "t": "Uma semana depois, ele estava sentado na frente da inspetora.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "leo",
+    "cenario": "delegacia",
+    "cara": "medo",
+    "pose": "mesa"
+   },
+   "titulo": "NA DELEGACIA",
+   "cor": "vermelho",
+   "clima": "investigacao"
+  },
+  {
+   "t": "Tudo começou num anúncio, à noite.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "leo",
+    "cenario": "sala",
+    "cara": "sorriso",
+    "pose": "digita",
+    "objeto": "celular"
+   },
+   "faixa": "8 DIAS ANTES",
+   "clima": "memoria",
+   "pausa": 0.35
+  },
+  {
+   "t": "Aparelho novo. Sem caixa. Sem nota. Só hoje.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Vendedor",
+    "foto": "cinza",
+    "msgs": [
+     {
+      "eu": 0,
+      "txt": "Zerado, sem uso"
+     },
+     {
+      "eu": 1,
+      "txt": "Tem nota fiscal?"
+     },
+     {
+      "eu": 0,
+      "txt": "Perdi a nota, por isso o preço",
+      "cor": "vermelho"
+     }
+    ]
+   },
+   "som": "pop"
+  },
+  {
+   "t": "Eles se encontraram na rua. O vendedor não quis nem dizer o nome.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "vendedor",
+    "com": "leo",
+    "cenario": "frente",
+    "acao": "entrega",
+    "objeto": "celular",
+    "cara": "malicia",
+    "cara2": "sorriso"
+   }
+  },
+  {
+   "t": "No mesmo bairro, Ana chorava. Aquele celular tinha as fotos do pai dela.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "ana",
+    "cenario": "sala",
+    "cara": "triste",
+    "pose": "abatido",
+    "luz": "triste"
+   },
+   "faixa": "ANA, A DONA",
+   "clima": "silencio",
+   "pausa": 0.4
+  },
+  {
+   "t": "Ele tinha sido furtado dentro do ônibus.",
+   "plano": {
+    "tipo": "objeto",
+    "objeto": "celular",
+    "fundo": "azul"
+   },
+   "titulo": "FURTADO",
+   "cor": "vermelho",
+   "clima": "memoria"
+  },
+  {
+   "t": "Mas Ana fez a coisa certa. Registrou a ocorrência, com o número do IMEI.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "ana",
+    "cenario": "delegacia",
+    "cara": "serio",
+    "pose": "mostra",
+    "objeto": "documento"
+   },
+   "titulo": "IMEI",
+   "cor": "amarelo"
+  },
+  {
+   "t": "O IMEI é a identidade do aparelho. Quando Léo ligou o celular, a polícia encontrou.",
+   "plano": {
+    "tipo": "rastro",
+    "nos": [
+     "ANA",
+     "OPERADORA",
+     "LÉO"
+    ]
+   },
+   "clima": "investigacao"
+  },
+  {
+   "t": "Eu não sabia que era furtado!",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "leo",
+    "cenario": "delegacia",
+    "cara": "medo",
+    "pose": "fala"
+   },
+   "voz": "leo",
+   "pausa": 0.25
+  },
+  {
+   "t": "Helena fez uma pergunta só: por R$ 400, você não desconfiou?",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "helena",
+    "cenario": "delegacia",
+    "cara": "serio",
+    "pose": "aponta"
+   },
+   "titulo": "NÃO DESCONFIOU?",
+   "cor": "amarelo"
+  },
+  {
+   "t": "O silêncio dele respondeu.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "leo",
+    "cenario": "delegacia",
+    "cara": "triste",
+    "pose": "abatido"
+   },
+   "clima": "silencio",
+   "pausa": 0.2
+  },
+  {
+   "t": "O celular voltou pra Ana, com todas as fotos do pai.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "ana",
+    "cenario": "sala",
+    "cara": "feliz",
+    "pose": "segura",
+    "objeto": "celular"
+   },
+   "titulo": "ELE VOLTOU",
+   "cor": "verde",
+   "clima": "memoria",
+   "pausa": 0.3
+  },
+  {
+   "t": "E quem vendeu também foi encontrado. Tinha mais 14 aparelhos.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "helena",
+    "com": "vendedor",
+    "cenario": "esconderijo",
+    "acao": "prende"
+   },
+   "titulo": "14 CELULARES",
+   "cor": "vermelho",
+   "clima": "acao"
+  }
+ ],
+ "dicas": [
+  {
+   "t": "Preço baixo demais também é um aviso. Sem nota, não compre.",
+   "titulo": "SEM NOTA?\\NNÃO COMPRE",
+   "cor": "vermelho"
+  },
+  {
+   "t": "Disque asterisco, jogo da velha, zero seis, jogo da velha. Anote o IMEI do seu celular hoje.",
+   "titulo": "*#06#"
+  },
+  {
+   "t": "Foi furtado? Bloqueie a linha, bloqueie o IMEI, e registre a ocorrência.",
+   "passos": [
+    "BLOQUEIE A LINHA",
+    "BLOQUEIE O IMEI",
+    "REGISTRE A OCORRÊNCIA"
+   ]
+  }
+ ],
+ "pergunta": {
+  "t": "Você compraria? Seja sincero, aqui nos comentários. E mande pra quem adora uma pechincha.",
+  "titulo": "VOCÊ\\NCOMPRARIA?",
+  "plano": {
+   "tipo": "pessoa",
+   "quem": "leo",
+   "cenario": "sala",
+   "cara": "serio",
+   "pose": "fala"
+  }
+ },
+ "capa": {
+  "selo": "CELULAR DE R$ 400",
+  "linhas": [
+   "BARATO",
+   "SAIU CARO"
+  ],
+  "cor": "amarelo",
+  "cena": {
+   "quem": "leo",
+   "cenario": "delegacia",
+   "cara": "choque",
+   "pose": "segura",
+   "objeto": "celular"
+  }
+ },
+ "legenda": {
+  "gancho": "Um celular de R$ 5.000 por R$ 400. Sorte ou problema?",
+  "texto": "Léo achou que tinha feito o negócio do ano. Uma semana depois, estava na delegacia. Do outro lado da história, Ana só queria de volta as fotos do pai.",
+  "dicas": [
+   "Preço muito abaixo do normal é sinal de alerta",
+   "Exija nota fiscal e confira o IMEI",
+   "Anote o IMEI do seu aparelho: disque *#06#",
+   "Foi furtado? Bloqueie a linha e o IMEI e registre a ocorrência"
+  ],
+  "pergunta": "Você compraria? Seja sincero nos comentários."
+ },
+ "hashtags": [
+  "celular",
+  "receptacao",
+  "celularroubado",
+  "imei",
+  "pechincha",
+  "alerta",
+  "direitopenal",
+  "delegacia24h",
+  "animacao3d"
+ ]
+}

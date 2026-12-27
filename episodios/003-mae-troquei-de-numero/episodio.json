@@ -1,0 +1,352 @@
+{
+ "id": "003-mae-troquei-de-numero",
+ "origem": "equipe",
+ "titulo": "\"Mãe, troquei de número.\" O filho estava na sala.",
+ "lei": "fraude_eletronica",
+ "presos": [
+  "tiago"
+ ],
+ "elenco": {
+  "ivone": {
+   "pele": "clara",
+   "cabelo": "grisalho",
+   "penteado": "curly",
+   "roupa": "#8a6ad0",
+   "calca": "#4a4a5a",
+   "extras": [
+    "oculos"
+   ],
+   "voz": "pf_dora"
+  },
+  "bruno": {
+   "pele": "clara",
+   "cabelo": "castanho",
+   "penteado": "short",
+   "roupa": "#3a9a6a",
+   "calca": "#35507a",
+   "voz": "pm_santa"
+  },
+  "tiago": {
+   "pele": "clara",
+   "cabelo": "loiro",
+   "penteado": "cap",
+   "chapeu": "#c83a34",
+   "roupa": "#20242e",
+   "extras": [
+    "corrente"
+   ],
+   "voz": "pm_santa"
+  }
+ },
+ "cenas": [
+  {
+   "t": "A mensagem dizia: mãe, troquei de número. Mas o filho estava sentado na sala.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Número novo",
+    "foto": "cinza",
+    "msgs": [
+     {
+      "eu": 0,
+      "txt": "Oi mãe, é o Bruno"
+     },
+     {
+      "eu": 0,
+      "txt": "Troquei de número"
+     }
+    ]
+   },
+   "titulo": "OI, MÃE",
+   "clima": "misterio"
+  },
+  {
+   "t": "Só que dona Ivone só descobriu isso depois de 3 transferências.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "ivone",
+    "cenario": "cozinha",
+    "cara": "choque",
+    "pose": "segura",
+    "objeto": "celular",
+    "treme": 1
+   },
+   "titulo": "3 PIX",
+   "cor": "vermelho",
+   "clima": "golpe"
+  },
+  {
+   "t": "Era uma terça-feira comum. Ela fazia o almoço, quando o celular apitou.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "ivone",
+    "cenario": "cozinha",
+    "cara": "sorriso",
+    "pose": "mesa",
+    "camera": "medio"
+   },
+   "faixa": "MEIA HORA ANTES",
+   "clima": "memoria",
+   "pausa": 0.35,
+   "som": "notificacao"
+  },
+  {
+   "t": "A foto era do Bruno. O jeito de falar, também.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Bruno (novo)",
+    "foto": "cinza",
+    "msgs": [
+     {
+      "eu": 0,
+      "txt": "Mãe, meu celular caiu na água"
+     },
+     {
+      "eu": 0,
+      "txt": "Salva esse número aqui"
+     }
+    ]
+   }
+  },
+  {
+   "t": "Aí, veio o pedido.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Bruno (novo)",
+    "foto": "cinza",
+    "msgs": [
+     {
+      "eu": 0,
+      "txt": "Preciso pagar um boleto hoje"
+     },
+     {
+      "eu": 0,
+      "txt": "Meu banco travou"
+     },
+     {
+      "eu": 0,
+      "txt": "Me empresta R$ 1.900?",
+      "cor": "vermelho"
+     }
+    ],
+    "luz": "golpe"
+   },
+   "clima": "golpe"
+  },
+  {
+   "t": "Ela quis ligar. Ele não atendeu. Disse que o microfone tinha quebrado.",
+   "plano": {
+    "tipo": "celular",
+    "nome": "Bruno (novo)",
+    "foto": "cinza",
+    "msgs": [
+     {
+      "eu": 1,
+      "txt": "Vou te ligar, filho"
+     },
+     {
+      "eu": 0,
+      "txt": "O microfone quebrou, mãe"
+     },
+     {
+      "eu": 0,
+      "txt": "É urgente",
+      "cor": "vermelho"
+     }
+    ],
+    "luz": "golpe"
+   },
+   "titulo": "NÃO ATENDEU",
+   "cor": "vermelho"
+  },
+  {
+   "t": "Mãe não pensa duas vezes. Foram R$ 5.700.",
+   "plano": {
+    "tipo": "saldo",
+    "de": 5700,
+    "para": 0,
+    "linhas": [
+     [
+      "Pix enviado",
+      "- R$ 1.900"
+     ],
+     [
+      "Pix enviado",
+      "- R$ 1.900"
+     ],
+     [
+      "Pix enviado",
+      "- R$ 1.900"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Então, a porta da cozinha abriu.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "bruno",
+    "cenario": "cozinha",
+    "cara": "sorriso",
+    "pose": "parado",
+    "camera": "medio"
+   },
+   "clima": "silencio",
+   "pausa": 0.3
+  },
+  {
+   "t": "Mãe, o almoço tá pronto?",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "bruno",
+    "cenario": "cozinha",
+    "cara": "sorriso",
+    "pose": "fala"
+   },
+   "voz": "bruno",
+   "titulo": "O BRUNO",
+   "pausa": 0.2
+  },
+  {
+   "t": "Ela olhou pro filho. Olhou pro celular. E entendeu tudo.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "ivone",
+    "cenario": "cozinha",
+    "cara": "serio>choque",
+    "pose": "segura",
+    "objeto": "celular",
+    "vira": 0.6
+   },
+   "pausa": 0.35
+  },
+  {
+   "t": "Bruno agiu rápido. Ligou pro banco em 10 minutos, e registrou a ocorrência.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "bruno",
+    "cenario": "cozinha",
+    "cara": "serio",
+    "pose": "telefone"
+   },
+   "titulo": "10 MINUTOS",
+   "cor": "verde",
+   "clima": "investigacao"
+  },
+  {
+   "t": "A inspetora Helena seguiu o dinheiro. A foto do Bruno tinha saído de uma rede social aberta.",
+   "plano": {
+    "tipo": "rastro",
+    "nos": [
+     "IVONE",
+     "CONTA 1",
+     "TIAGO"
+    ]
+   },
+   "faixa": "SIGA O DINHEIRO"
+  },
+  {
+   "t": "Na casa do golpista, havia uma lista com 200 mães.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "helena",
+    "cenario": "delegacia",
+    "cara": "serio",
+    "pose": "mostra",
+    "objeto": "documento"
+   },
+   "titulo": "200 MÃES",
+   "cor": "vermelho"
+  },
+  {
+   "t": "A próxima da lista recebeu uma ligação. Da polícia.",
+   "plano": {
+    "tipo": "dupla",
+    "quem": "helena",
+    "com": "tiago",
+    "cenario": "esconderijo",
+    "acao": "prende"
+   },
+   "clima": "acao",
+   "pausa": 0.25
+  },
+  {
+   "t": "E, como o aviso foi rápido, o banco ainda bloqueou uma parte do dinheiro.",
+   "plano": {
+    "tipo": "pessoa",
+    "quem": "ivone",
+    "cenario": "cozinha",
+    "cara": "sorriso",
+    "pose": "mesa"
+   },
+   "titulo": "UMA PARTE VOLTOU",
+   "cor": "verde",
+   "clima": "memoria"
+  }
+ ],
+ "dicas": [
+  {
+   "t": "Número novo pedindo dinheiro? Ligue pro número antigo.",
+   "titulo": "LIGUE PRO\\NNÚMERO ANTIGO"
+  },
+  {
+   "t": "Combine uma palavra secreta com a sua família.",
+   "titulo": "PALAVRA SECRETA"
+  },
+  {
+   "t": "Caiu no golpe? Avise o banco na hora, peça o MED, e registre a ocorrência.",
+   "passos": [
+    "AVISE O BANCO",
+    "PEÇA O MED",
+    "REGISTRE A OCORRÊNCIA"
+   ]
+  }
+ ],
+ "pergunta": {
+  "t": "Sua mãe já recebeu essa mensagem? Mande esse vídeo pra ela, agora.",
+  "titulo": "SUA MÃE SABE\\NDESSE GOLPE?",
+  "plano": {
+   "tipo": "pessoa",
+   "quem": "ivone",
+   "cenario": "cozinha",
+   "cara": "serio",
+   "pose": "bracos"
+  }
+ },
+ "capa": {
+  "selo": "GOLPE DO WHATSAPP",
+  "linhas": [
+   "NÃO ERA",
+   "O FILHO"
+  ],
+  "cor": "amarelo",
+  "cena": {
+   "quem": "ivone",
+   "cenario": "cozinha",
+   "cara": "choque",
+   "pose": "segura",
+   "objeto": "celular"
+  }
+ },
+ "legenda": {
+  "gancho": "\"Mãe, troquei de número.\" O filho estava em casa, esperando o almoço.",
+  "texto": "A foto era dele. O jeito de falar também. Só o número era de outra pessoa.",
+  "dicas": [
+   "Pediu dinheiro de número novo? Ligue para o número antigo",
+   "Combine uma palavra secreta com a família",
+   "Deixe a foto do perfil visível só para contatos",
+   "Caiu? Avise o banco na hora, peça o MED (até 80 dias) e registre a ocorrência"
+  ],
+  "pergunta": "Alguém da sua família já recebeu essa mensagem? Conte aqui e mande para a sua mãe."
+ },
+ "hashtags": [
+  "golpe",
+  "golpedowhatsapp",
+  "maetroqueidenumero",
+  "golpedopix",
+  "familia",
+  "estelionato",
+  "alerta",
+  "delegacia24h",
+  "animacao3d"
+ ]
+}
