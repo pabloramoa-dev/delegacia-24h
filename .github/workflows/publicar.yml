@@ -1,0 +1,57 @@
+name: 2. Publicar episódio
+# Publica às 19h de Brasília, no @delegacia24h, o episódio que ficou pronto de manhã (Reel + Stories, com capa e rótulo de IA).
+# Disparo principal: cron-job.org às 18h50 → {"event_type":"publicar"}. Reservas do GitHub: 19h25 e 20h40 (se já saiu, param em segundos).
+# Se o vídeo não estiver pronto, produz na hora. Sozinho, só roda com AUTOMATION_ENABLED=true.
+on:
+  repository_dispatch: {types: [publicar]}
+  schedule:
+    - cron: "25 22 * * *"
+    - cron: "40 23 * * *"
+  workflow_dispatch:
+    inputs:
+      episodio: {description: "Número do episódio (ex.: 004). Vazio = próximo da fila", type: string, default: ""}
+      publicar: {description: "Publicar mesmo no Instagram, agora?", type: boolean, default: false}
+permissions: {contents: write, issues: write}
+concurrency: {group: publicacao, cancel-in-progress: false}
+env: {ALVO: "19:00"}
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env: {DVH_TOOLS: "${{ github.workspace }}/ferramentas", DVH_PROC: "3", GH_TOKEN: "${{ github.token }}", PYTHONUNBUFFERED: "1", IG_USER_ID: "${{ secrets.IG_USER_ID }}", IG_ACCESS_TOKEN: "${{ secrets.IG_ACCESS_TOKEN }}", EXPECTED_IG_USERNAME: "${{ vars.EXPECTED_IG_USERNAME }}", META_GRAPH_VERSION: "${{ vars.META_GRAPH_VERSION }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - id: t
+        env: {EVENTO: "${{ github.event_name }}", IN_PUBLICAR: "${{ inputs.publicar }}", AUTOMATION_ENABLED: "${{ vars.AUTOMATION_ENABLED }}"}
+        run: python3 -m dvh.fila trava | tee -a "$GITHUB_STEP_SUMMARY"
+      - id: e
+        if: steps.t.outputs.publicar == 'sim'
+        env: {EPISODIO: "${{ inputs.episodio }}"}
+        run: |
+          python3 -m dvh.fila proximo; E=$(sed -n 's/^episodio=//p' "$GITHUB_OUTPUT"); echo "EP=$E" >> "$GITHUB_ENV"; pip install -q requests; python3 -m dvh.publicar destino
+          gh release view "pronto-$E" >/dev/null 2>&1 && echo "pronto=sim" >> "$GITHUB_OUTPUT" || echo "pronto=nao" >> "$GITHUB_OUTPUT"
+      - if: steps.e.outputs.pronto == 'nao'
+        uses: ./.github/actions/preparar
+      - name: Produzir na hora (não estava pronto)
+        if: steps.e.outputs.pronto == 'nao'
+        run: bash .github/produzir_e_guardar.sh "$EP"
+      - name: Aguardar as 19h
+        if: steps.t.outputs.publicar == 'sim' && github.event_name != 'workflow_dispatch'
+        run: |
+          F=$(( $(TZ=America/Sao_Paulo date -d "$(TZ=America/Sao_Paulo date +%F) $ALVO" +%s) - $(date +%s) )); echo "faltam $F s"; if [ $F -gt 0 ]; then sleep $F; fi
+      - name: Publicar o Reel
+        if: steps.t.outputs.publicar == 'sim'
+        run: |
+          B="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/pronto-$EP"; gh release download "pronto-$EP" -p legenda.txt --clobber
+          python3 -m dvh.publicar reel --episodio "$EP" --video-url "$B/video.mp4" --capa-url "$B/capa.jpg" --legenda legenda.txt
+      - name: Publicar nos Stories
+        if: steps.t.outputs.publicar == 'sim' && vars.STORIES_ENABLED != 'false'
+        continue-on-error: true
+        run: python3 -m dvh.publicar story --episodio "$EP" --video-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/pronto-$EP/video.mp4"
+      - name: Guardar o estado da fila
+        if: always() && steps.t.outputs.publicar == 'sim'
+        run: bash .github/gravar.sh "Fila - $EP" data
+      - name: Avisar falha
+        if: failure()
+        run: bash .github/avisar.sh falha "O episódio $EP não foi publicado" "Execução - $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

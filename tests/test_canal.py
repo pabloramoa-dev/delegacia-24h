@@ -24,7 +24,7 @@ def test_numeros_falados():
 def test_validador_barra(muda, parte):
     e = copy.deepcopy(ler("003-mae-troquei-de-numero")); muda(e); assert any(parte in x for x in validar.validar(e))
 def test_trava(monkeypatch, tmp_path):
-    h = lambda s: dt.datetime.fromisoformat(f"2026-12-28T{s}:00-03:00"); monkeypatch.setattr(fila, "ARQ", tmp_path / "f.json"); monkeypatch.setenv("AUTOMATION_ENABLED", "false"); monkeypatch.setattr(fila, "agora", lambda: h("18:10"))
+    h = lambda s: dt.datetime.fromisoformat(f"2026-12-28T{s}:00-03:00"); monkeypatch.setattr(fila, "ARQ", tmp_path / "f.json"); monkeypatch.setenv("AUTOMATION_ENABLED", "false"); monkeypatch.setattr(fila, "agora", lambda: h("18:50"))
     assert fila.trava("schedule", False, None)["seguir"] == "nao"; assert fila.trava("workflow_dispatch", False, None) == dict(seguir="sim", publicar="nao", motivo="manual")
     monkeypatch.setenv("AUTOMATION_ENABLED", "true"); assert fila.trava("repository_dispatch", False, None)["publicar"] == "sim"
     fila.registrar("001-falsa-central", "publicado"); assert fila.trava("schedule", False, None)["seguir"] == "nao"; assert "001-falsa-central" not in fila.prontos()

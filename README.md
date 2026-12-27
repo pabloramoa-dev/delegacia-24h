@@ -7,9 +7,9 @@ Produz e publica sozinho um episódio por dia no Instagram **@delegacia24h**: hi
 | Quando (Brasília) | O que acontece | Workflow |
 |---|---|---|
 | 4h20 | Se houver menos de 6 episódios prontos, a IA escreve até 2 e abre um aviso com o texto | Escrever roteiros |
-| 18h05 | O cron-job.org chama o GitHub, que monta o próximo episódio da fila | Episódio do dia |
-| 19h | Publica o Reel, com capa e rótulo de IA, e também nos Stories | Episódio do dia |
-| 19h25 e 20h40 | Reservas: só agem se o das 19h não saiu | Episódio do dia |
+| 9h40 | Monta o próximo episódio da fila (40 a 60 min) e guarda em **Releases**; dá para assistir antes | 1. Produzir episódio |
+| 19h | Publica o Reel, com capa e rótulo de IA, e também nos Stories | 2. Publicar episódio |
+| 19h25 e 20h40 | Reservas: só agem se o das 19h não saiu | 2. Publicar episódio |
 
 **Ligar ou desligar:** Settings → Secrets and variables → Actions → Variables → `AUTOMATION_ENABLED` (`true` ou `false`).
 
@@ -17,11 +17,11 @@ Produz e publica sozinho um episódio por dia no Instagram **@delegacia24h**: hi
 
 - Secrets: `IG_USER_ID`, `IG_ACCESS_TOKEN`, `GEMINI_API_KEY` e, de reserva, `GROQ_API_KEY`.
 - Variables: `AUTOMATION_ENABLED`, `EXPECTED_IG_USERNAME` = `delegacia24h`. Opcionais: `STORIES_ENABLED`, `GEMINI_MODEL`, `GROQ_MODEL`, `META_GRAPH_VERSION`.
-- cron-job.org: `POST https://api.github.com/repos/pabloramoa-dev/delegacia-24h/dispatches`, corpo `{"event_type":"episodio"}`, todo dia às 18h05.
+- cron-job.org: `POST https://api.github.com/repos/pabloramoa-dev/delegacia-24h/dispatches`, com o corpo `{"event_type":"produzir"}` às 9h40 e `{"event_type":"publicar"}` às 18h50.
 
 ## Testar sem publicar
 
-Actions → Episódio do dia → Run workflow, com "publicar" desmarcado. O vídeo fica nos arquivos da execução.
+Actions → 1. Produzir episódio → Run workflow. O vídeo, a capa e a legenda aparecem em Releases. Esse workflow nunca publica.
 
 ## Episódios
 

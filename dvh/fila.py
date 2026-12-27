@@ -14,7 +14,7 @@ def saida(**k):
     for a, b in k.items(): print(f"{a}={b}")
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f: [f.write(f"{a}={b}\n") for a, b in k.items()]
-def trava(evento, publicar, episodio, alvo="19:00", preparo=70, prazo="22:30"):
+def trava(evento, publicar, episodio, alvo="19:00", preparo=25, prazo="22:30"):
     """Decide se esta execução segue e se publica. Manual nunca espera nem é barrado pela janela, mas só publica se marcado."""
     manual = evento == "workflow_dispatch"; ligado = os.environ.get("AUTOMATION_ENABLED") == "true"; n = agora(); m = lambda s: n.replace(hour=int(s[:2]), minute=int(s[3:]), second=0, microsecond=0)
     if manual: return dict(seguir="sim", publicar="sim" if publicar else "nao", motivo="manual")

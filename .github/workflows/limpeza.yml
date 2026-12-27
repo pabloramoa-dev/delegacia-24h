@@ -1,5 +1,5 @@
 name: Limpeza
-# Domingo: apaga a mídia temporária com mais de 7 dias. Os vídeos continuam no Instagram.
+# Domingo: apaga a mídia de episódios já publicados há mais de 7 dias. Os vídeos continuam no Instagram.
 on: {schedule: [{cron: "0 6 * * 0"}], workflow_dispatch: {}}
 permissions: {contents: write}
 jobs:
@@ -8,5 +8,7 @@ jobs:
     timeout-minutes: 10
     env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
     steps:
+      - uses: actions/checkout@v4
       - run: |
-          L=$(date -u -d '7 days ago' +%FT%TZ); gh release list --limit 200 --json tagName,createdAt --jq ".[] | select(.createdAt < \"$L\") | select(.tagName | startswith(\"reel-\")) | .tagName" | while read -r T; do gh release delete "$T" --cleanup-tag --yes; done
+          L=$(date -u -d '7 days ago' +%FT%TZ); gh release list --limit 200 --json tagName,createdAt --jq ".[] | select(.createdAt < \"$L\") | select(.tagName | startswith(\"pronto-\")) | .tagName" | while read -r T; do
+            if [ "$(jq -r --arg e "${T#pronto-}" '.[$e].status // ""' data/fila.json)" = publicado ]; then gh release delete "$T" --cleanup-tag --yes; fi; done

@@ -1,0 +1,36 @@
+name: 1. Produzir episódio
+# Todo dia às 9h40 de Brasília monta o próximo episódio da fila (40 a 60 minutos) e guarda em Releases como "pronto-<episódio>".
+# Dá para assistir ali antes de ele ir ao ar às 19h. Disparo externo: cron-job.org → {"event_type":"produzir"}.
+# Não publica nada. Sozinho, só roda com AUTOMATION_ENABLED=true; pelo botão, roda sempre.
+on:
+  repository_dispatch: {types: [produzir]}
+  schedule:
+    - cron: "40 12 * * *"
+    - cron: "10 16 * * *"
+  workflow_dispatch:
+    inputs:
+      episodio: {description: "Número do episódio (ex.: 004). Vazio = próximo da fila", type: string, default: ""}
+permissions: {contents: write, issues: write}
+concurrency: {group: producao, cancel-in-progress: false}
+jobs:
+  produzir:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTOMATION_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: {DVH_TOOLS: "${{ github.workspace }}/ferramentas", DVH_PROC: "3", GH_TOKEN: "${{ github.token }}", PYTHONUNBUFFERED: "1"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - id: e
+        env: {EPISODIO: "${{ inputs.episodio }}"}
+        run: |
+          python3 -m dvh.fila proximo; E=$(sed -n 's/^episodio=//p' "$GITHUB_OUTPUT")
+          if [ "$GITHUB_EVENT_NAME" != workflow_dispatch ] && gh release view "pronto-$E" >/dev/null 2>&1; then echo "já está pronto"; echo "fazer=nao" >> "$GITHUB_OUTPUT"; else echo "fazer=sim" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.e.outputs.fazer == 'sim'
+        uses: ./.github/actions/preparar
+      - name: Produzir e guardar
+        if: steps.e.outputs.fazer == 'sim'
+        run: bash .github/produzir_e_guardar.sh "${{ steps.e.outputs.episodio }}"
+      - name: Avisar falha
+        if: failure()
+        run: bash .github/avisar.sh falha "A produção do episódio não terminou" "Execução - $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
